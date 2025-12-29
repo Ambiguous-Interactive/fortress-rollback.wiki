@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/logo.svg" alt="Fortress Rollback" width="160">
+  <img src="assets/logo.svg" alt="Fortress Rollback" width="160">
 </p>
 
 # Fortress Rollback
@@ -23,7 +23,7 @@ Fortress Rollback is a **correctness-first** Rust library for peer-to-peer rollb
 Get up and running with Fortress Rollback in minutes.
 
 <!-- markdownlint-disable MD046 -->
-=== "Cargo.toml"
+### Cargo.toml
 
     ```toml
     [dependencies]
@@ -31,7 +31,7 @@ Get up and running with Fortress Rollback in minutes.
     serde = { version = "1.0", features = ["derive"] }
     ```
 
-=== "Basic Session"
+### Basic Session
 
     ```rust
     use fortress_rollback::{
@@ -84,8 +84,8 @@ Get up and running with Fortress Rollback in minutes.
 ---
 
 <!-- markdownlint-disable MD046 -->
-!!! info "Fork of GGRS"
-
+> **Fork of GGRS**
+>
     Fortress Rollback is a hardened fork of [GGRS](https://github.com/gschup/ggrs) (Good Game Rollback System). It maintains API compatibility where possible while adding formal verification, eliminating panics, and fixing determinism bugs.
 
     **Key improvements over GGRS:**

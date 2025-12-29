@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/logo.svg" alt="Fortress Rollback" width="128">
+  <img src="assets/logo.svg" alt="Fortress Rollback" width="128">
 </p>
 
 # Fortress Rollback User Guide
@@ -1562,7 +1562,7 @@ impl NonBlockingSocket<MyPeerId> for MyWebSocketTransport {
 }
 ```
 
-See the [custom socket example](../examples/custom_socket.rs) for a complete implementation guide.
+See the [custom socket example](https://github.com/wallstop/fortress-rollback/blob/main/examples/custom_socket.rs) for a complete implementation guide.
 
 #### Building for WASM
 
