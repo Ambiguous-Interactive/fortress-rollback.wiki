@@ -10,7 +10,7 @@ Fortress Rollback is a **correctness-first** Rust library for peer-to-peer rollb
 
 ---
 
-##  Key Features
+## Key Features
 
 <!-- markdownlint-disable MD030 -->
 
@@ -18,7 +18,7 @@ Fortress Rollback is a **correctness-first** Rust library for peer-to-peer rollb
 
 ---
 
-##  Quick Start
+## Quick Start
 
 Get up and running with Fortress Rollback in minutes.
 
@@ -75,7 +75,7 @@ Get up and running with Fortress Rollback in minutes.
 
 ---
 
-##  Where to Go Next
+## Where to Go Next
 
 <!-- markdownlint-disable MD030 -->
 
@@ -90,10 +90,10 @@ Get up and running with Fortress Rollback in minutes.
 
     **Key improvements over GGRS:**
 
-    -  All `panic!` and `assert!` converted to recoverable errors
-    -  Deterministic `BTreeMap`/`BTreeSet` instead of `HashMap`/`HashSet`
-    -  1100+ tests with ~92% code coverage
-    -  TLA+, Z3, and Kani formal verification
+    - All `panic!` and `assert!` converted to recoverable errors
+    - Deterministic `BTreeMap`/`BTreeSet` instead of `HashMap`/`HashSet`
+    - 1100+ tests with ~92% code coverage
+    - TLA+, Z3, and Kani formal verification
 
-    [:octicons-arrow-right-24: Full comparison](Fortress-vs-GGRS)
+    [Full comparison](Fortress-vs-GGRS)
 <!-- markdownlint-enable MD046 -->
