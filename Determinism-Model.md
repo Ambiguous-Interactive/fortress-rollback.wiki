@@ -1,4 +1,4 @@
-<!-- SYNC: This source doc syncs to wiki/Determinism-Model.md. -->
+<!-- SYNC: This wiki page is generated from docs/specs/determinism-model.md. Edit docs source. -->
 
 <p align="center">
   <img src="assets/logo-small.svg" alt="Fortress Rollback" width="64">
@@ -140,7 +140,7 @@ fn spawn_enemy(state: &mut GameState, rng: &mut SeededRng) {
 ```rust
 // Must implement these traits
 pub trait Config: 'static {
-    type Input: Copy + Clone + PartialEq + Default
+    type Input: Copy + Clone + PartialEq + Eq + Default
               + Serialize + DeserializeOwned;
     // ...
 }

@@ -1,4 +1,4 @@
-<!-- SYNC: This source doc syncs to wiki/Fortress-vs-GGRS.md. -->
+<!-- SYNC: This wiki page is generated from docs/fortress-vs-ggrs.md. Edit docs source. -->
 
 <p align="center">
   <img src="assets/logo.svg" alt="Fortress Rollback" width="128">
@@ -329,6 +329,7 @@ pub enum InvalidFrameReason {
     NotConfirmed { confirmed_frame: Frame },
     NullOrNegative,
     MissingState,
+    ReplayExhausted { last_frame: Frame },
     Custom(&'static str),
 }
 ```

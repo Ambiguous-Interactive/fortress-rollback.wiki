@@ -1,4 +1,4 @@
-<!-- SYNC: This source doc syncs to wiki/Changelog.md. -->
+<!-- SYNC: This wiki page is generated from docs/changelog.md. Edit docs source. -->
 
 # Changelog
 

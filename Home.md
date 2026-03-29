@@ -1,4 +1,4 @@
-<!-- SYNC: This source doc syncs to wiki/Home.md. -->
+<!-- SYNC: This wiki page is generated from docs/index.md. Edit docs source. -->
 
 <p align="center">
   <img src="assets/logo.svg" alt="Fortress Rollback" width="160">
@@ -48,7 +48,7 @@ use serde::{Deserialize, Serialize};
 use std::net::SocketAddr;
 
 // Define your input and state types
-#[derive(Copy, Clone, PartialEq, Default, Serialize, Deserialize)]
+#[derive(Copy, Clone, PartialEq, Eq, Default, Serialize, Deserialize)]
 struct MyInput { buttons: u8 }
 
 #[derive(Clone, Serialize, Deserialize)]

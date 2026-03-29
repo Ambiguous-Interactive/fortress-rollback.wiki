@@ -1,4 +1,4 @@
-<!-- SYNC: This source doc syncs to wiki/Formal-Specification.md. -->
+<!-- SYNC: This wiki page is generated from docs/specs/formal-spec.md. Edit docs source. -->
 
 <p align="center">
   <img src="assets/logo-small.svg" alt="Fortress Rollback" width="64">

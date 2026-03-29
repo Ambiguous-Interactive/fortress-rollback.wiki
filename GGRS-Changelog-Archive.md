@@ -1,4 +1,4 @@
-<!-- SYNC: This source doc syncs to wiki/GGRS-Changelog-Archive.md. -->
+<!-- SYNC: This wiki page is generated from docs/ggrs-changelog-archive.md. Edit docs source. -->
 
 # GGRS Historical Changelog Archive
 

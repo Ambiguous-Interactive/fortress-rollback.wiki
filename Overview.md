@@ -1,4 +1,4 @@
-<!-- SYNC: This source doc syncs to wiki/Overview.md. -->
+<!-- SYNC: This wiki page is generated from docs/specs/README.md. Edit docs source. -->
 
 # Formal Specifications
 

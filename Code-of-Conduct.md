@@ -1,4 +1,4 @@
-<!-- SYNC: This source doc syncs to wiki/Code-of-Conduct.md. -->
+<!-- SYNC: This wiki page is generated from docs/code-of-conduct.md. Edit docs source. -->
 
 # Contributor Covenant Code of Conduct
 
